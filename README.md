@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sauravpawar.vercel.app/">
-    <img src="https://sauravpawar.vercel.app/images/og-banner.png" alt="Saurav Pawar — Frontend & Web Team Lead" width="100%" />
+    <img src="https://sauravpawar.vercel.app/images/og-banner.png?v=2" alt="Saurav Pawar — Frontend & Web Team Lead" width="100%" />
   </a>
 </p>
 
