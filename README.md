@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sauravpawar.vercel.app/">
-    <img src="https://sauravpawar.vercel.app/images/og-banner.png" alt="Saurav Pawar — Full Stack Web Developer & Team Leader" width="100%" />
+    <img src="https://sauravpawar.vercel.app/images/og-banner.png" alt="Saurav Pawar — Frontend & Web Team Lead" width="100%" />
   </a>
 </p>
 
@@ -23,19 +23,19 @@
 
 ### About Me
 
-- **Full Stack Web Developer & Team Leader** at **Future Face Tech Pvt. Ltd.** (Sep 2022 – Present), based in **Mumbai, India**
-- Leading technical delivery and mentoring developers while staying hands-on across **React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, MongoDB, ERP frontends, and custom WordPress platforms**
-- Open to **Full-Time Full Stack Developer** and **Team Lead** opportunities — source repos for commercial/SaaS builds stay private, with live deployments showcased below
+- **Frontend & Web Team Lead** at **Future Face Tech Pvt. Ltd.** (Sep 2022 – Present), based in **Mumbai, India**
+- Promoted from Web Developer to Team Lead managing a **3-developer team** across **20+ client projects** in India and Canada — including the **Acadmin Event Management System** (`React.js`, `Node.js`, `PostgreSQL`)
+- Hands-on with **React.js, Next.js, JavaScript (ES6+), Node.js, Express.js, PostgreSQL, Prisma, MongoDB, ERP frontends, UI/UX design, and custom WordPress platforms**
+- Open to **Frontend / React Developer**, **Web Team Lead**, and **Technical Delivery Lead** roles — commercial/SaaS source repos stay private, with live deployments showcased below
 
 ---
 
-### Personal Full-Stack Builds
+### Selected Personal Web Applications
 
 | Project | Live Demo | Overview & Architecture | Stack |
 | :--- | :--- | :--- | :--- |
-| **Shopcore** | [shopcore-store.vercel.app](https://shopcore-store.vercel.app) | 3-app luxury jewellery e-commerce system — SEO-ready Next.js storefront, React/Vite Admin ERP (granular RBAC, drag-and-drop homepage CMS, bulk XLSX import, cart recovery), and TypeScript/Express API with live metal-rate pricing engine, Razorpay checkout, PDF invoices & GST | `Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Razorpay` |
+| **Shopcore** | [shopcore-store.vercel.app](https://shopcore-store.vercel.app) | 3-app luxury jewellery e-commerce system — SEO-ready Next.js storefront, React/Vite Admin CMS (granular RBAC, drag-and-drop homepage builder, bulk XLSX import, cart recovery), and Node.js/Express API with live metal-rate pricing engine, Razorpay checkout, PDF invoices & GST | `Next.js` `React.js` `JavaScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Razorpay` |
 | **Wallify** | [wallifywalls.vercel.app](https://wallifywalls.vercel.app) | AI-automated 4K & OLED media platform — infinite masonry frontend, role-protected Admin CMS, creator uploads, JWT auth, Cloudinary CDN delivery, and automated daily Gemini AI `node-cron` pipeline | `React.js` `Vite` `Redux Toolkit` `Node.js` `Express.js` `MongoDB` `Cloudinary` `Docker` |
-| **ClientScout** | [clientscout.xyz](https://clientscout.xyz) | AI lead generation & freelance outreach SaaS — Google Maps business discovery, automated Cheerio website auditing, Gemini AI shareable proposals, WhatsApp/SMTP/FullCalendar/cron follow-ups, Email OTP & 2FA, credit billing & Admin console | `React.js` `TypeScript` `Vite` `Node.js` `Express.js` `MongoDB` `Gemini AI` `Docker` |
 
 ---
 
@@ -51,11 +51,10 @@
 
 ### Tech Stack
 
-**Frontend**
+**Frontend & UI/UX**
 
 ![React](https://img.shields.io/badge/React.js-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-0F172A?style=flat-square&logo=redux&logoColor=764ABC)
